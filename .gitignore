@@ -1,0 +1,12 @@
+# Large binary weights & installers are distributed via GitHub Releases
+*.gguf
+*.gguf.part*
+*.safetensors
+*.exe
+*.zip
+__pycache__/
+*.pyc
+.env
+candidates.jsonl
+extracted_tasks.json
+wechat.jsonl
