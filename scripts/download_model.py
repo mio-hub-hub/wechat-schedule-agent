@@ -14,7 +14,7 @@ TARGET_GGUF = MODEL_DIR / "qwen3.5-4b-wechat-schedule-Q8_0.gguf"
 
 # 发布后自动替换为实际仓库与 Release Tag
 GITHUB_REPO = os.getenv("WECHAT_SCHEDULE_GITHUB_REPO", "mio-hub-hub/wechat-schedule-agent")
-RELEASE_TAG = os.getenv("WECHAT_SCHEDULE_RELEASE_TAG", "v1.0.0")
+RELEASE_TAG = os.getenv("WECHAT_SCHEDULE_RELEASE_TAG", "v2.0.0")
 PARTS = [
     "qwen3.5-4b-wechat-schedule-Q8_0.gguf.part1",
     "qwen3.5-4b-wechat-schedule-Q8_0.gguf.part2",
